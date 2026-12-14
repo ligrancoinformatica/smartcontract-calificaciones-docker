@@ -1,0 +1,17 @@
+
+> smartcontract-calificaciones-docker@1.0.0 test
+> hardhat test --no-compile
+
+
+
+  Registro de Calificaciones Academicas
+    ✔ 01 - Registro correcto de SHA-256
+    ✔ 02 - Verificacion de integridad
+    ✔ 03 - Actualizacion y control de versiones
+    ✔ 04 - Rechazo de registros duplicados
+    ✔ 05 - Rechazo de usuarios no autorizados
+    ✔ 06 - Rechazo de huellas vacias
+
+
+  6 passing (758ms)
+
