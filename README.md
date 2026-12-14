@@ -56,33 +56,42 @@ docker run --rm smartcontract-calificaciones:1.0.0
 
 El contenedor ejecuta las pruebas sobre la red local de Hardhat.
 
-## Publicacion en Docker Hub
+## Imagen publicada en Docker Hub
 
-Iniciar sesion con una cuenta de Docker Hub:
+Repositorio publico:
+https://hub.docker.com/r/ligranco/smartcontract-calificaciones
 
-```bash
-docker login
-```
+Version: 1.0.0
 
-Definir el nombre de usuario de Docker Hub:
-
-```bash
-read -rp "Usuario de Docker Hub: " DOCKERHUB_USER
-```
-
-Etiquetar y publicar la imagen:
+### Descarga de la imagen
 
 ```bash
-docker tag smartcontract-calificaciones:1.0.0 "$DOCKERHUB_USER/smartcontract-calificaciones:1.0.0"
-docker push "$DOCKERHUB_USER/smartcontract-calificaciones:1.0.0"
+docker pull ligranco/smartcontract-calificaciones:1.0.0
 ```
 
-## Descarga y ejecucion de la imagen publicada
+### Ejecucion directa
 
 ```bash
-docker pull "$DOCKERHUB_USER/smartcontract-calificaciones:1.0.0"
-docker run --rm "$DOCKERHUB_USER/smartcontract-calificaciones:1.0.0"
+docker run --rm ligranco/smartcontract-calificaciones:1.0.0
 ```
+
+No se requiere una cuenta de Docker Hub para descargar
+y ejecutar esta imagen publica.
+
+## Verificacion de la imagen publicada
+
+Se verifico el acceso a la imagen mediante una
+configuracion temporal de Docker sin credenciales guardadas.
+
+Resultados obtenidos:
+
+- Pruebas aprobadas: 6 de 6.
+- Pruebas fallidas: 0.
+- Tiempo de ejecucion: 845 ms.
+- Codigo de salida: 0.
+
+La evidencia se encuentra en:
+[evidencias/verificacion-dockerhub.txt](evidencias/verificacion-dockerhub.txt)
 
 ## Resultados obtenidos
 

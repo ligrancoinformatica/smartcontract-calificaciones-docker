@@ -1,0 +1,21 @@
+1.0.0: Pulling from ligranco/smartcontract-calificaciones
+Digest: sha256:1ab7a7871d7838cf372e30f94d5b5d8a87668855435e38ba732445de2cb782a6
+Status: Image is up to date for ligranco/smartcontract-calificaciones:1.0.0
+docker.io/ligranco/smartcontract-calificaciones:1.0.0
+
+> smartcontract-calificaciones-docker@1.0.0 test
+> hardhat test --no-compile
+
+
+
+  Registro de Calificaciones Academicas
+    ✔ 01 - Registro correcto de SHA-256
+    ✔ 02 - Verificacion de integridad
+    ✔ 03 - Actualizacion y control de versiones
+    ✔ 04 - Rechazo de registros duplicados
+    ✔ 05 - Rechazo de usuarios no autorizados
+    ✔ 06 - Rechazo de huellas vacias
+
+
+  6 passing (845ms)
+
