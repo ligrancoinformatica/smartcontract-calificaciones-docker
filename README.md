@@ -108,11 +108,9 @@ La ejecucion inicial satisfactoria registro seis pruebas aprobadas en 804 ms y u
 
 ## Alcance y seguridad
 
-El proyecto utiliza datos ficticios y una red blockchain local de pruebas. No contiene credenciales reales ni informacion personal de estudiantes.
+El proyecto utiliza una red blockchain local de pruebas. No contiene credenciales reales ni informacion personal sensible de estudiantes.
 
 El contrato constituye un prototipo academico y no reemplaza el sistema institucional de calificaciones ni la arquitectura propuesta con Hyperledger Fabric.
-
-Para un entorno real se requieren controles adicionales de privacidad, autorizacion por roles y auditoria de seguridad.
 
 ## Reproduccion de la publicacion
 
