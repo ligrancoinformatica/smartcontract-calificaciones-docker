@@ -113,3 +113,13 @@ El proyecto utiliza datos ficticios y una red blockchain local de pruebas. No co
 El contrato constituye un prototipo academico y no reemplaza el sistema institucional de calificaciones ni la arquitectura propuesta con Hyperledger Fabric.
 
 Para un entorno real se requieren controles adicionales de privacidad, autorizacion por roles y auditoria de seguridad.
+
+## Reproduccion de la publicacion
+
+Con una cuenta autorizada en Docker Hub:
+
+```bash
+docker login
+docker tag smartcontract-calificaciones:1.0.0 ligranco/smartcontract-calificaciones:1.0.0
+docker push ligranco/smartcontract-calificaciones:1.0.0
+```
